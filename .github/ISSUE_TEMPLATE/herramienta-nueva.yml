@@ -1,0 +1,59 @@
+name: Herramienta nueva / New tool
+description: Propón una herramienta de finanzas con IA para la organización. / Propose an AI-for-finance tool for the organization.
+title: "[Herramienta] "
+labels: ["propuesta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este issue es público: no incluyas datos personales, de clientes ni información confidencial.
+        *This issue is public: do not include personal, client or confidential information.*
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre / Name
+      placeholder: ej. dcf-skill
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área / Area
+      options:
+        - Portafolios / Portfolios
+        - Valuación / Valuation
+        - Riesgo / Risk
+        - Presupuestos / Budgeting
+        - Contabilidad / Accounting
+        - Tu dinero / Personal finance
+        - Otra / Other
+    validations:
+      required: true
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Qué hace y para quién / What it does and for whom
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Repositorio (si ya existe) / Repository (if it exists)
+  - type: textarea
+    id: ia
+    attributes:
+      label: Uso de IA / AI use
+      description: Herramientas, para qué y quién revisó qué. / Tools, what for, and who reviewed what.
+    validations:
+      required: true
+  - type: checkboxes
+    id: requisitos
+    attributes:
+      label: Requisito mínimo / Minimum bar
+      options:
+        - label: Licencia de código abierto / Open-source license
+          required: true
+        - label: Sin datos de clientes ni confidenciales / No client or confidential data
+          required: true
+        - label: Aviso "no es asesoría de inversión" / "Not investment advice" disclaimer
+          required: true
