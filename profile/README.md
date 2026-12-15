@@ -18,21 +18,21 @@
 ## Quiénes somos
 
 Formamos a profesionales de finanzas para trabajar con IA y conservar su criterio. En vivo, con
-casos reales, y con expertos que hacen este trabajo todos los días.
+casos reales, y con expertos que hacen este trabajo.
 
 Partimos de cómo ya trabajas, no de la herramienta: mapeas el proceso, conviertes tu criterio en
-contexto y skills, y le pasas a la IA lo que hace bien, paso a paso. **Tu conocimiento es el
-activo; la IA es cómo escala.**
+contexto y skills, y le pasas a la IA lo que hace bien, paso a paso. Tu conocimiento es el
+activo; la IA es cómo escala.
 
-Aquí publicamos, en código abierto, las herramientas que construimos en cada sesión de
-**Analyst Happy Hour**: skills, agentes, modelos y plantillas para portafolios, valuación, riesgo,
-presupuestos, contabilidad y más.
+Aquí publicamos en código abierto las herramientas de Analyst Happy Hour, la sesión semanal
+gratuita: skills, agentes y plantillas para portafolios, valuación, riesgo, presupuestos y
+contabilidad.
 
 ## Proyectos / Projects
 
 | Área / Area | Proyecto / Project | Descripción / Description |
 |---|---|---|
-| Próximamente / Coming soon | Herramientas de Analyst Happy Hour, Temporada 1 | Las herramientas de cada sesión se publican aquí a partir de enero de 2027. / Each session's tools are published here starting January 2027. |
+| Próximamente / Coming soon | Analyst Happy Hour, Temporada 1 | Los primeros repositorios llegan con la primera sesión. / The first repositories arrive with the first session. |
 
 ¿Construiste algo con IA para finanzas? [Propón tu herramienta](https://github.com/Analyst-Labs/.github/issues/new?template=herramienta-nueva.yml). / *Built an AI tool for finance? [Propose it](https://github.com/Analyst-Labs/.github/issues/new?template=herramienta-nueva.yml).*
 
@@ -80,14 +80,14 @@ Guía completa: [CONTRIBUTING.md](https://github.com/Analyst-Labs/.github/blob/m
 ### Who we are
 
 We train finance professionals to work with AI while keeping their judgment. Live, with real cases,
-taught by experts who do this work every day.
+taught by experts who do this work.
 
 We start from how you already work, not from the tool: you map the process, turn your judgment into
-context and skills, and hand AI what it does well, step by step. **Your knowledge is the asset; AI
-is how it scales.**
+context and skills, and hand AI what it does well, step by step. Your knowledge is the asset; AI
+is how it scales.
 
-Here we publish, as open source, the tools we build in each **Analyst Happy Hour** session: skills,
-agents, models and templates for portfolios, valuation, risk, budgeting, accounting and more.
+Here we publish the open-source tools from Analyst Happy Hour, our free weekly session: skills,
+agents and templates for portfolios, valuation, risk, budgeting and accounting.
 
 ### How we work
 
